@@ -5,20 +5,16 @@
 🚀 Interested in Generative AI, Optimization & AI Agents  
 
 ## 🔧 Tech Stack  
-- Python, PyTorch, TensorFlow  
+- Python, PyTorch, TensorFlow, C++
 - Machine Learning, LLMs, RAG, PEFT  
 - CVXPY, OR-Tools, Optimization  
-- Docker, FastAPI  
+- Docker, FastAPI
 
 ## 📌 Projects  
-- **Face Parsing from Scratch** – Lightweight DL model  
+- **AI agent for file parsing** 
+- **Face Parsing from Scratch** – Mobile Net v3 model  
 - **SRGAN-based Super-Resolution** – FFHQ training  
-- **LP/QP Solver Selector Agent** – AI-assisted optimization  
-- **Resume BERT Parser**  
-
-## 📈 GitHub Stats  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nadirnnk)
 
 ## 📫 Connect with Me  
-Email: nadirnnnk@gmail.com  
-LinkedIn: https://www.linkedin.com/in/<your-username>  
+Email: nadirnnk@gmail.com  
+LinkedIn: https://www.linkedin.com/in/nadirnnk147
