@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Nadir 👋  
 
-<!--
-**nadirnnk/nadirnnk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI Master's graduate from NTU  
+💻 Machine Learning & LLM Engineer  
+🚀 Interested in Generative AI, Optimization & AI Agents  
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack  
+- Python, PyTorch, TensorFlow  
+- Machine Learning, LLMs, RAG, PEFT  
+- CVXPY, OR-Tools, Optimization  
+- Docker, FastAPI  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects  
+- **Face Parsing from Scratch** – Lightweight DL model  
+- **SRGAN-based Super-Resolution** – FFHQ training  
+- **LP/QP Solver Selector Agent** – AI-assisted optimization  
+- **Resume BERT Parser**  
+
+## 📈 GitHub Stats  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nadirnnk)
+
+## 📫 Connect with Me  
+Email: nadirnnnk@gmail.com  
+LinkedIn: https://www.linkedin.com/in/<your-username>  
